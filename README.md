@@ -1,6 +1,6 @@
 # skills
 
-Claude Code 개인 스킬과 부속 유틸리티 모음. 스킬은 디렉토리 하나가 단위고, 각 디렉토리의 `SKILL.md`가 본문이다.
+Claude Code 개인 스킬과 부속 유틸리티 모음. 일부 스킬은 Codex에서도 쓴다. 스킬은 디렉토리 하나가 단위고, 각 디렉토리의 `SKILL.md`가 본문이다.
 
 ## 설치
 
@@ -12,6 +12,8 @@ git clone https://github.com/idoyo7/skills.git ~/src/skills
 `install.sh`는 `SKILL.md`를 가진 디렉토리마다 `~/.claude/skills/<이름>` 심링크를 걸어준다. 이미 같은 이름의 실디렉토리가 있으면 건너뛰고 알려주니, 수동으로 치운 뒤 다시 돌리면 된다.
 
 스킬 디렉토리에 `.codex-skill` 파일이 있으면 Codex에도 걸어준다. `${CODEX_HOME:-~/.codex}` 디렉토리가 이미 있을 때만 `skills/<이름>` 링크를 만들고, Codex를 쓰지 않는 머신에는 아무것도 만들지 않는다. 지금은 `memo/`와 `wiki/`가 해당한다.
+
+Codex에서는 `$memo`, `$wiki`로 명시 호출한다. 새 환경의 검색 경로, `main` 반영 확인, Outline 설정은 [Codex 스킬 추가·원격 환경 가이드](docs/codex-skills.md)를 따른다.
 
 스킬 밑에 `agents/` 디렉토리가 있으면 그 안의 `*.md`도 `~/.claude/agents/`에 심링크한다. 스킬이 `Agent` 도구로 부르는 서브에이전트는 거기 있어야 인식되기 때문이다. 규칙은 스킬과 같다 — 같은 이름의 실파일이 있으면 건너뛰고 알린다.
 
@@ -64,3 +66,5 @@ git clone https://github.com/idoyo7/skills.git ~/src/skills
 ## 스킬 추가하기
 
 디렉토리 하나 만들고 `SKILL.md`에 frontmatter(`name`, `description`)를 채운 뒤 `install.sh`를 다시 돌린다.
+
+Codex에도 설치할 스킬에는 빈 `.codex-skill` 파일을 함께 추가한다. 이 마커는 이 레포의 설치 스크립트가 읽는 파일이다. 새 스킬 작성부터 `main` 반영 확인, Codex 등록, 원격 환경의 `wiki` 호출 검증까지는 [상세 가이드](docs/codex-skills.md)에 정리했다.
