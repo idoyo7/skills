@@ -45,7 +45,7 @@ Astra의 편집 뒤에는 Claude의 monolith·finalizer로 문체를 다시 다�
 
 기존 run 필드에 다음을 추가한다.
 
-- `editor: "astra"`, `model: "gpt-6-astra"`, `effort: "xhigh"`
+- `editor: "astra"`, `model: "gpt-6.3-astra"`, `effort: "xhigh"`
 - `preparation: "draft-and-findings"` 또는 `"prepolished"`, `edit_scope`: 실제 편집 제약
 - 대상별 `attempts`: 시도마다 입력 프롬프트·후보·검증 기록의 경로와 SHA-256, 실행 결과와 보정 사유
 
@@ -71,7 +71,7 @@ Astra의 편집 뒤에는 Claude의 monolith·finalizer로 문체를 다시 다�
 PROJECT_ROOT="{대상 프로젝트 절대경로}"
 ATTEMPT="{이번 파일의 새 시도 디렉토리 절대경로}"
 codex exec -C "$PROJECT_ROOT" \
-  -m gpt-6-astra -c 'model_reasoning_effort="xhigh"' \
+  -m gpt-6.3-astra -c 'model_reasoning_effort="xhigh"' \
   -o "$ATTEMPT/candidate.md" - \
   < "$ATTEMPT/prompt.md" \
   > "$ATTEMPT/stdout.log" 2> "$ATTEMPT/stderr.log"

@@ -21,7 +21,7 @@ Codex에서는 `$memo`, `$wiki`로 명시 호출한다. 새 환경의 검색 경
 
 | 디렉토리 | 호출 이름 | 설명 |
 |---|---|---|
-| `wwe/` | `/wwe` | 마크다운 윤문·구조 재작성·Astra high 최종 퇴고 handoff(v1.7). 한국어 명확성 지침을 모든 편집 경로에 공통 적용 |
+| `wwe/` | `/wwe` | 마크다운 윤문·구조 재작성·Astra xhigh 전면 재개편 handoff(v1.8). 한국어 명확성 지침을 모든 편집 경로에 공통 적용 |
 | `jondae/` | `/jondae` | 어투를 존댓말로 맞추는 마무리 패스 (`안된다 → 안됩니다`). 종결어미만 바꾸고 구조·수치·코드는 바이트 보존, 검증은 스크립트가 강제 |
 | `memo/` | `/memo` | Memos(usememos) 메모 서비스 조회·검색·저장·수정·삭제. `scripts/memo.py` 하나가 REST API를 호출하고, 서비스 주소와 토큰은 사용자 홈의 `~/.config/memo.json`에만 둔다. Claude Code와 Codex 공용 |
 | `wiki/` | `/wiki` | Outline 위키(셀프호스팅)의 문서 조회·검색·저장·수정·이동·삭제와 이미지 업로드. 긴 문서는 wiki, 짧은 메모는 memo. `scripts/wiki.py` 하나가 REST API를 호출한다. outline-vm 포크 위키의 도식 코드 블록 작성 규칙은 `wiki/references/diagrams.md`에 있다. 서비스 주소와 API 키 위치는 사용자 홈의 `~/.config/outline.json`에만 둔다. Claude Code와 Codex 공용 |
